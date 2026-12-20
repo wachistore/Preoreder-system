@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f5f1">
+<title>PREORDER CLUB | ติดตามสถานะพรีออเดอร์</title>
+<style>
+:root{--ink:#22251f;--muted:#777c72;--paper:#f7f5f1;--card:#fff;--line:#e9e7e0;--green:#496b55;--green2:#e9f0e9;--orange:#b97936;--orange2:#fbf0e3;--shadow:0 12px 36px rgba(40,45,35,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.55}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1120px;margin:auto;padding:0 24px}.topbar{background:#fff;border-bottom:1px solid var(--line)}.topinner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:850;letter-spacing:.12em;font-size:18px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.2em;font-weight:600}.top-actions{display:flex;align-items:center;gap:10px}.pill{border-radius:999px;padding:8px 13px;font-size:12px;font-weight:700;background:var(--green2);color:var(--green)}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:750;transition:.2s}.btn-primary{background:var(--green);color:#fff}.btn-primary:hover{background:#385541}.btn-light{background:#f2f1ec;color:var(--ink)}.btn-line{background:#06c755;color:#fff}.hero{padding:42px 0 24px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--green);text-transform:uppercase}.hero h1{font-size:clamp(26px,4vw,38px);line-height:1.2;margin:9px 0}.hero p{margin:0;color:var(--muted)}.lookup{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;gap:10px;max-width:590px;box-shadow:var(--shadow)}.lookup input{border:0;outline:0;flex:1;min-width:0;padding:0 8px}.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,.85fr);gap:20px;padding:10px 0 50px}.stack{display:grid;gap:18px;align-content:start}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}.cardhead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:18px}.card h2{font-size:17px;margin:0 0 4px}.sub{font-size:12px;color:var(--muted)}.order-id{font-size:12px;color:var(--muted);font-weight:700}.product{display:flex;gap:15px;align-items:center;padding:15px;background:#faf9f6;border-radius:14px}.product-art{width:70px;height:70px;border-radius:12px;background:linear-gradient(145deg,#e9e4d8,#d4ddcf);display:grid;place-items:center;font-size:28px;flex-shrink:0}.product h3{margin:0 0 3px;font-size:15px}.product p{margin:0;color:var(--muted);font-size:12px}.price{margin-left:auto;text-align:right;white-space:nowrap}.price strong{display:block;font-size:16px}.price span{font-size:11px;color:var(--muted)}.progress{margin:23px 0 8px;display:flex;justify-content:space-between;position:relative}.progress:before{content:"";position:absolute;left:13px;right:13px;top:13px;height:2px;background:#e7e8e1}.step{position:relative;z-index:1;text-align:center;width:16.66%;font-size:10px;color:#999}.dot{width:27px;height:27px;border-radius:50%;margin:0 auto 8px;background:#eeeee9;border:3px solid #fff;box-shadow:0 0 0 1px #e5e6df}.step.done .dot{background:var(--green);box-shadow:0 0 0 1px var(--green)}.step.current{color:var(--green);font-weight:800}.step.current .dot{background:#fff;box-shadow:0 0 0 2px var(--green);border:6px solid var(--green2)}.status-note{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:13px;background:var(--green2);margin-top:18px}.status-note .emoji{font-size:20px}.status-note strong{display:block;font-size:13px;color:var(--green)}.status-note p{font-size:12px;color:#56675a;margin:3px 0 0}.detailrow{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}.detailrow:last-child{border:0}.detailrow span:first-child{color:var(--muted)}.balance{background:#fcf8f1;border:1px solid #f0e4d2;border-radius:15px;padding:17px;margin-top:16px}.balance-top{display:flex;justify-content:space-between;align-items:center}.balance strong{font-size:25px;color:#9a642e}.balance small{display:block;color:var(--muted);font-size:11px}.balance .btn{margin-top:12px;width:100%;background:var(--orange);color:white}.mini-title{font-size:13px;font-weight:800;margin:0 0 12px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:700;color:#62675e}.field input,.field select,.field textarea{width:100%;border:1px solid #e5e4dd;border-radius:10px;padding:11px 12px;background:#fff;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--green)}.field textarea{min-height:76px;resize:vertical}.hint{font-size:11px;color:var(--muted);margin:8px 0 0}.upload{border:1.5px dashed #c9cec4;border-radius:13px;padding:18px;text-align:center;background:#fbfcfa}.upload input{max-width:100%;font-size:12px}.upload p{font-size:11px;color:var(--muted);margin:6px 0 0}.tracking{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}.tracking:last-child{border:0}.tracking strong{font-size:13px}.tracking span{display:block;color:var(--muted);font-size:11px}.tracking a{font-size:12px;font-weight:800;color:var(--green);text-decoration:none;white-space:nowrap}.tracking a:hover{text-decoration:underline}.linebox{background:#f0faf3;border:1px solid #d7efdf;border-radius:15px;padding:17px}.linebox h3{font-size:14px;margin:0 0 5px}.linebox p{font-size:12px;color:#587060;margin:0 0 12px}.linebox .btn{width:100%}.timeline{border-left:2px solid #e8e9e2;margin:0 0 0 7px;padding-left:18px}.event{position:relative;padding:0 0 17px}.event:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--green);left:-23.5px;top:5px}.event strong{font-size:12px}.event p{font-size:11px;color:var(--muted);margin:2px 0}.footer{border-top:1px solid var(--line);padding:22px 0 35px;color:var(--muted);font-size:11px;text-align:center}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#242a24;color:#fff;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);font-size:13px;display:none;z-index:10;max-width:90%;text-align:center}.toast.show{display:block}.hidden{display:none!important}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.hero{padding-top:30px}.topinner{height:66px}.card{padding:18px}}
+@media(max-width:520px){.wrap{padding:0 15px}.brand{font-size:15px}.top-actions .pill{display:none}.hero h1{font-size:28px}.lookup{padding:9px}.lookup .btn{padding:10px 12px}.card{border-radius:15px;padding:15px}.product{align-items:flex-start}.product-art{width:58px;height:58px}.price strong{font-size:14px}.progress{margin-left:-7px;margin-right:-7px}.step{font-size:9px}.dot{width:23px;height:23px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.detailrow{font-size:12px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topinner">
+  <div class="brand">PREORDER CLUB<small>YOUR ORDER, OUR CARE</small></div>
+  <div class="top-actions"><span class="pill">CUSTOMER PORTAL</span><button class="btn btn-light" onclick="showToast('ตัวอย่างหน้าเว็บสำหรับสาธิตการใช้งาน')">วิธีใช้งาน</button></div>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">ORDER TRACKING · PREORDER</div>
+    <h1>ติดตามพรีออเดอร์ของคุณ</h1>
+    <p>เช็กสถานะสินค้า กำหนดเข้าไทย ชำระยอดคงเหลือ และจัดการที่อยู่จัดส่งได้ในที่เดียว</p>
+    <div class="lookup"><input id="orderSearch" value="PO-2026-0188" aria-label="เลขที่คำสั่งซื้อ" placeholder="กรอกเลขที่คำสั่งซื้อ"><button class="btn btn-primary" onclick="lookupOrder()">ค้นหาออเดอร์</button></div>
+  </section>
+  <section class="grid">
+    <div class="stack">
+      <article class="card">
+        <div class="cardhead"><div><h2>สถานะคำสั่งซื้อ</h2><div class="sub">อัปเดตล่าสุด 20 ธ.ค. 2026 · 13:40 น.</div></div><div class="order-id">#PO-2026-0188</div></div>
+        <div class="product"><div class="product-art">👜</div><div><h3>กระเป๋า Everyday Mini</h3><p>สี Cream · จำนวน 1 ชิ้น</p><p>ร้านค้า: Official Store</p></div><div class="price"><strong>฿2,490</strong><span>ราคาสินค้า</span></div></div>
+        <div class="progress" aria-label="สถานะ 4 จาก 6">
+          <div class="step done"><div class="dot"></div>ส่งออเดอร์<br>เข้าร้าน</div>
+          <div class="step done"><div class="dot"></div>สั่งสินค้า<br>แล้ว</div>
+          <div class="step done"><div class="dot"></div>รอสินค้า<br>เข้าไทย</div>
+          <div class="step current"><div class="dot"></div>รอชำระ<br>ยอดคงเหลือ</div>
+          <div class="step"><div class="dot"></div>เตรียมการ<br>จัดส่ง</div>
+          <div class="step"><div class="dot"></div>จัดส่งแล้ว</div>
+        </div>
+        <div class="status-note"><div class="emoji">📦</div><div><strong>สินค้ากำลังรอชำระยอดคงเหลือ</strong><p>สินค้าถึงประเทศไทยแล้ว คาดว่าจะพร้อมจัดส่งหลังตรวจสอบยอดชำระภายใน 1–2 วันทำการ</p></div></div>
+        <div style="margin-top:18px"><div class="detailrow"><span>วันที่สั่งซื้อ</span><strong>2 ธ.ค. 2026</strong></div><div class="detailrow"><span>วันที่ร้านค้าส่งสินค้า</span><strong>5 ธ.ค. 2026</strong></div><div class="detailrow"><span>สถานะขนส่งระหว่างประเทศ</span><strong>ถึงประเทศไทยแล้ว</strong></div><div class="detailrow"><span>วันที่คาดว่าจะเข้าไทย</span><strong>20 ธ.ค. 2026</strong></div></div>
+      </article>
+      <article class="card">
+        <div class="cardhead"><div><h2>ที่อยู่สำหรับจัดส่ง</h2><div class="sub">ตรวจสอบและแจ้งเปลี่ยนที่อยู่ได้ก่อนแพ็กสินค้า</div></div><span class="pill">ที่อยู่ปัจจุบัน</span></div>
+        <form id="addressForm" onsubmit="saveAddress(event)">
+          <div class="formgrid">
+            <div class="field"><label>ชื่อ-นามสกุลผู้รับ</label><input required value="วราภรณ์ ใจดี" id="recipient"></div>
+            <div class="field"><label>เบอร์โทรศัพท์</label><input required value="08X-XXX-1234" id="phone"></div>
+            <div class="field full"><label>ที่อยู่จัดส่ง</label><textarea required id="address">99/12 ถนนสุขุมวิท แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพฯ 10110</textarea></div>
+            <div class="field"><label>รหัสไปรษณีย์</label><input required value="10110" id="postcode"></div>
+            <div class="field"><label>หมายเหตุถึงขนส่ง (ถ้ามี)</label><input id="addressNote" placeholder="เช่น ฝากไว้ที่นิติบุคคล"></div>
+          </div>
+          <p class="hint">การเปลี่ยนที่อยู่จะส่งเป็นคำขอให้ร้านค้าตรวจสอบ หากแพ็กหรือส่งสินค้าแล้วอาจไม่สามารถเปลี่ยนได้</p>
+          <button class="btn btn-light" style="margin-top:13px" type="submit">บันทึก / แจ้งเปลี่ยนที่อยู่</button>
+        </form>
+      </article>
+      <article class="card">
+        <div class="cardhead"><div><h2>แจ้งชำระเงินและแนบสลิป</h2><div class="sub">โอนยอดคงเหลือ แล้วแนบหลักฐานเพื่อให้แอดมินตรวจสอบ</div></div></div>
+        <div class="balance"><div class="balance-top"><div><small>ยอดคงเหลือที่ต้องชำระ</small><strong>฿1,290.00</strong></div><span class="pill" style="background:#f7e6d1;color:#98612c">รอชำระ</span></div><div class="detailrow"><span>ราคาสินค้า</span><strong>฿2,490.00</strong></div><div class="detailrow"><span>ยอดมัดจำที่ชำระแล้ว</span><strong>฿1,200.00</strong></div><div class="detailrow"><span>ค่าจัดส่งในไทย</span><strong>฿0.00</strong></div><button class="btn" onclick="showToast('ตัวอย่าง: เปิดรายละเอียดบัญชีรับโอน — กรุณาตั้งค่าบัญชีจริงในระบบหลังบ้าน')">ดูบัญชีสำหรับโอนเงิน</button></div>
+        <form id="slipForm" onsubmit="submitSlip(event)" style="margin-top:17px">
+          <div class="field"><label>ชื่อบัญชีผู้โอน</label><input required placeholder="ระบุชื่อบัญชีที่ใช้โอน"></div>
+          <div class="formgrid" style="margin-top:11px"><div class="field"><label>ยอดที่โอน (บาท)</label><input required type="number" min="1" step="0.01" placeholder="1290"></div><div class="field"><label>วันที่โอน</label><input required type="date"></div></div>
+          <div class="upload" style="margin-top:13px"><div style="font-size:23px">🧾</div><strong style="font-size:13px">แนบสลิปการโอนเงิน</strong><p>รองรับ JPG, PNG หรือ PDF (ไม่เกิน 10 MB)</p><input required type="file" accept="image/*,.pdf" style="margin-top:10px"></div>
+          <p class="hint">ระบบตัวอย่างนี้ยังไม่ตรวจสอบสลิปอัตโนมัติ การตรวจสอบยอดเงินจริงต้องเชื่อมต่อระบบหลังบ้าน/ผู้ให้บริการตรวจสลิป</p>
+          <button class="btn btn-primary" type="submit" style="width:100%;margin-top:13px">ส่งหลักฐานให้ร้านค้าตรวจสอบ</button>
+        </form>
+      </article>
+    </div>
+    <aside class="stack">
+      <article class="card">
+        <div class="cardhead"><div><h2>การจัดส่ง</h2><div class="sub">ข้อมูลเลขพัสดุจะแสดงเมื่อร้านค้าจัดส่งแล้ว</div></div></div>
+        <div class="detailrow"><span>บริษัทขนส่ง</span><strong id="carrier">ยังไม่จัดส่ง</strong></div>
+        <div class="detailrow"><span>เลข Tracking</span><strong id="trackingNo">—</strong></div>
+        <div class="tracking"><div><strong>ไปรษณีย์ไทย</strong><span>ตรวจสอบสถานะพัสดุ</span></div><a href="https://track.thailandpost.com/" target="_blank" rel="noopener">ติดตามพัสดุ ↗</a></div>
+        <div class="tracking"><div><strong>Flash Express</strong><span>ตรวจสอบสถานะพัสดุ</span></div><a href="https://www.flashexpress.co.th/fle/tracking" target="_blank" rel="noopener">ติดตามพัสดุ ↗</a></div>
+        <p class="hint">เมื่อมีเลขพัสดุ ร้านค้าจะอัปเดตเลข Tracking และลิงก์ติดตามให้ในหน้านี้</p>
+      </article>
+      <article class="card">
+        <h2 style="margin-bottom:16px">ประวัติอัปเดตออเดอร์</h2>
+        <div class="timeline">
+          <div class="event"><strong>รอชำระยอดคงเหลือ</strong><p>20 ธ.ค. 2026 · สินค้าถึงประเทศไทยแล้ว</p></div>
+          <div class="event"><strong>รอสินค้าเข้าไทย</strong><p>10 ธ.ค. 2026 · อยู่ระหว่างขนส่งมายังประเทศไทย</p></div>
+          <div class="event"><strong>สั่งสินค้าแล้ว</strong><p>5 ธ.ค. 2026 · ร้านค้าต่างประเทศยืนยันคำสั่งซื้อ</p></div>
+          <div class="event"><strong>ส่งออเดอร์เข้าร้าน</strong><p>2 ธ.ค. 2026 · รับยอดมัดจำเรียบร้อย</p></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="linebox"><h3>💬 รับแจ้งเตือนผ่าน LINE Official</h3><p>หลังยืนยันยอดมัดจำ ร้านค้าสามารถพาลูกค้าไปเพิ่มเพื่อน LINE Official เพื่อรับการแจ้งเตือนสถานะสินค้า ยอดคงเหลือ และเลขพัสดุ</p><a class="btn btn-line" style="display:block;text-align:center;text-decoration:none" id="lineLink" href="https://line.me/" target="_blank" rel="noopener">เพิ่มเพื่อน LINE Official</a><p style="margin:10px 0 0;font-size:10px">* กรุณาเปลี่ยนลิงก์นี้เป็น LINE Official Account ของร้าน</p></div>
+      </article>
+      <article class="card">
+        <h2 style="margin-bottom:12px">ขั้นตอนสถานะสินค้า</h2>
+        <div class="detailrow"><span>1. ส่งออเดอร์เข้าร้าน</span><span>รับคำสั่งซื้อและยอดมัดจำ</span></div>
+        <div class="detailrow"><span>2. สั่งสินค้าแล้ว</span><span>ร้านค้าต่างประเทศยืนยัน</span></div>
+        <div class="detailrow"><span>3. รอสินค้าเข้าไทย</span><span>อยู่ระหว่างขนส่ง</span></div>
+        <div class="detailrow"><span>4. รอชำระยอดคงเหลือ</span><span>แจ้งยอดที่ต้องชำระ</span></div>
+        <div class="detailrow"><span>5. เตรียมการจัดส่ง</span><span>ตรวจสอบยอดและแพ็กสินค้า</span></div>
+        <div class="detailrow"><span>6. จัดส่งสินค้า</span><span>แจ้งบริษัทและเลข Tracking</span></div>
+      </article>
+    </aside>
+  </section>
+</main>
+<footer class="footer"><div class="wrap">PREORDER CLUB · ระบบติดตามคำสั่งซื้อสำหรับลูกค้า · ข้อมูลในหน้านี้เป็นข้อมูลตัวอย่าง</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+function showToast(message){const t=document.getElementById('toast');t.textContent=message;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),3500)}
+function lookupOrder(){const v=document.getElementById('orderSearch').value.trim();if(!v){showToast('กรุณากรอกเลขที่คำสั่งซื้อ');return}showToast('ตัวอย่างหน้าเว็บ: ค้นหาออเดอร์ '+v+' — ต้องเชื่อมต่อฐานข้อมูลจริง')}
+function saveAddress(e){e.preventDefault();showToast('ส่งคำขอบันทึก/เปลี่ยนที่อยู่แล้ว (ตัวอย่าง) กรุณารอร้านค้ายืนยัน');}
+function submitSlip(e){e.preventDefault();const f=e.target.querySelector('input[type=file]').files[0];if(f&&f.size>10*1024*1024){showToast('ไฟล์มีขนาดเกิน 10 MB');return}showToast('รับข้อมูลแจ้งโอนในตัวอย่างแล้ว — ยังไม่ได้ส่งไฟล์หรือยืนยันการชำระเงินจริง');}
+</script>
+</body></html>
